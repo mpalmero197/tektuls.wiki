@@ -1,0 +1,3 @@
+Welcome to the TekTuls wiki!
+
+I'm working to fix the Network Speed card so that may be a minute. This is a hobby which means I have no ETA currently. Only donations can change that, but I see this as a free tool for everyone so I don't want you to donate unless you want to. I added the buy me a coffee button for those instances, but if you just add TekTuls.com to your bookmarks, I would appreciate that as well! Thanks for your support!
